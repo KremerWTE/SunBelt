@@ -1,0 +1,117 @@
+# ============================================================
+# SunBelt — .gitignore
+# ============================================================
+
+# ── Claude Code ─────────────────────────────────────────────
+.claude/settings.local.json
+
+# ── Operating System ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDEs & Editors ──────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# ── Node.js ─────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.pnp.*
+dist/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+.nyc_output/
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.env
+.venv
+venv/
+ENV/
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── .NET / C# ────────────────────────────────────────────────
+bin/
+obj/
+*.user
+*.suo
+.vs/
+publish/
+*.nupkg
+*.snupkg
+TestResults/
+[Rr]elease/
+[Dd]ebug/
+
+# ── Secrets & Credentials ────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+appsettings.Production.json
+appsettings.Staging.json
+secrets.json
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ── Data files (add exceptions as needed) ───────────────────
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+!data/README.md
+!data/sample/
+!data/*.example.*
+
+# ── Temporary files ──────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.cache
+
+# ── Archives ─────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
+*.7z
